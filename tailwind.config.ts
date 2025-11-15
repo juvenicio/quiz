@@ -62,6 +62,11 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
+        // Custom vibrant colors for the theme
+        vibrantPurple: '#8a2be2',
+        vibrantPink: '#ff69b4',
+        vibrantCyan: '#00ffff',
+        vibrantMagenta: '#ff00ff',
       },
       borderRadius: {
         lg: "var(--radius)",
